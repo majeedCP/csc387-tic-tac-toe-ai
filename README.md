@@ -34,4 +34,4 @@ The 12 test methods cover all 5,478 legal reachable boards, all opponent continu
 
 X maximizes utility: +1 for X winning, 0 for a draw and -1 for O winning. O minimizes the same value. Equal-valued moves prefer center, corners, then edges. There is no fastest-win preference, training, probabilistic opponent model or difficulty setting. Full-depth search is appropriate for a small 3 by 3 game, but does not scale to large games without further techniques.
 
-This educational project was developed with AI assistance. Review and understand the implementation and follow applicable course rules before using it for assessment.
+AI tools assisted with development. Review and understand the implementation and follow applicable course rules before using it for assessment.
