@@ -27,10 +27,8 @@ class Game:
             header.create_line(x, 120, x+12, 108, x+24, 120, fill=GOLD, width=1)
             header.create_polygon(x+8, 128, x+12, 124, x+16, 128, x+12, 132,
                                   outline=GOLD, fill="", width=1)
-        header.create_text(280, 15, text="Tic Tac Toe AI", anchor="n", fill=IVORY,
+        header.create_text(280, 35, text="Tic Tac Toe AI", anchor="n", fill=IVORY,
                            font=("Segoe UI", 32, "bold"))
-        header.create_text(280, 78, text="A classic game. A thoughtful opponent.",
-                           anchor="n", fill="#E1E8DC", font=("Segoe UI", 11, "bold"))
         frame = tk.Frame(root, bg=IVORY, padx=32, pady=16)
         frame.pack(fill="both")
         tk.Label(frame, text="CHOOSE YOUR SIDE", bg=IVORY, fg=GREEN,

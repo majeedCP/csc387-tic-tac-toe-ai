@@ -6,7 +6,7 @@
 
 Python 3.10+ · Tkinter · Full-depth Minimax
 
-<img src="docs/game-preview.png" alt="The Saudi-inspired Tic Tac Toe interface showing a highlighted winning row, session scores and the reason for the AI's last move" width="390">
+<img src="docs/game-preview.png" alt="The Saudi-inspired Tic Tac Toe interface with a centered title, session scores and move-explanation controls" width="390">
 
 An offline game in deep green, warm ivory and gold, with subtle Najdi-inspired geometry.
 
